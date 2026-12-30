@@ -31,3 +31,11 @@ Applies brand colors and typography to documents and artifacts. Use when brand c
 [Skill 仓库](https://github.com/chymbyted/skill-r0006-p143)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0006-p143/releases/latest/download/skill.zip)
+
+## pdf
+
+Work with PDF files: read and extract text or tables, merge or split pages, fill out PDF forms, add watermarks, and create new PDFs.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0006-p153)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0006-p153/releases/latest/download/skill.zip)
