@@ -33,8 +33,8 @@ Toolkit for styling artifacts with a theme: 10 curated color palette and font pa
 [安装 Skill](https://github.com/chymbyted/skill-r0006-p169/releases/latest/download/skill.zip)
 ## pdf
 
-Work with PDF files: read and extract text or tables, merge or split pages, fill out PDF forms, add watermarks, and create new PDFs.
+PDF 表格填写与字段提取技能（可填写表单调值、字段校验、输出 PDF）
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0006-p153)
+[Skill 仓库](https://github.com/chymbyted/skill-r0006-p184)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0006-p153/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0006-p184/releases/latest/download/skill.zip)
