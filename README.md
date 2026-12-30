@@ -26,12 +26,11 @@ Applies brand colors and typography to documents and artifacts. Use when brand c
 
 ## theme-factory
 
-多套现成主题（配色与字体成对搭配）的样式套件：为演示、文档、报告和 HTML 页面挑选主题并统一配色与字体
+Toolkit for styling artifacts with a theme: 10 curated color palette and font pairing themes for slides, docs, reports and HTML pages.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0006-p143)
+[Skill 仓库](https://github.com/chymbyted/skill-r0006-p169)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0006-p143/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0006-p169/releases/latest/download/skill.zip)
 ## pdf
 
 Work with PDF files: read and extract text or tables, merge or split pages, fill out PDF forms, add watermarks, and create new PDFs.
