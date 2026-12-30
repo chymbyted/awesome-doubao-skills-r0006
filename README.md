@@ -15,3 +15,11 @@ Excel / CSV 表格处理技能：创建工作簿、编辑已有表格、套用�
 [Skill 仓库](https://github.com/chymbyted/skill-r0006-p100)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0006-p100/releases/latest/download/skill.zip)
+
+## brand-guidelines
+
+Anthropic 品牌配色与字体排版：给文档、幻灯片和 HTML 页面套用品牌配色、字体与层级规范
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0006-p111)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0006-p111/releases/latest/download/skill.zip)
