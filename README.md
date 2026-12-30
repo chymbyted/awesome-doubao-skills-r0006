@@ -18,8 +18,8 @@ Excel / CSV 表格处理技能：创建工作簿、编辑已有表格、套用�
 
 ## brand-guidelines
 
-Anthropic 品牌配色与字体排版：给文档、幻灯片和 HTML 页面套用品牌配色、字体与层级规范
+Applies brand colors and typography to documents and artifacts. Use when brand colors or style guidelines, visual formatting, or company design standards apply.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0006-p111)
+[Skill 仓库](https://github.com/chymbyted/skill-r0006-p130)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0006-p111/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0006-p130/releases/latest/download/skill.zip)
