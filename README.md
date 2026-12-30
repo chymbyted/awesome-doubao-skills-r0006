@@ -23,3 +23,11 @@ Applies brand colors and typography to documents and artifacts. Use when brand c
 [Skill 仓库](https://github.com/chymbyted/skill-r0006-p130)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0006-p130/releases/latest/download/skill.zip)
+
+## theme-factory
+
+多套现成主题（配色与字体成对搭配）的样式套件：为演示、文档、报告和 HTML 页面挑选主题并统一配色与字体
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0006-p143)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0006-p143/releases/latest/download/skill.zip)
