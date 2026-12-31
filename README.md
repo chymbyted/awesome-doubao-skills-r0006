@@ -38,3 +38,11 @@ PDF 表单与文档处理技能：填写可填表单、提取表单字段信息�
 [Skill 仓库](https://github.com/chymbyted/skill-r0006-p236)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0006-p236/releases/latest/download/skill.zip)
+
+## using-git-worktrees
+
+Git 工作区隔离技能：用 git worktree 为功能分支创建独立工作目录，避免切换分支时打断当前开发
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0006-p275)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0006-p275/releases/latest/download/skill.zip)
