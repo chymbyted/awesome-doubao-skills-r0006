@@ -51,6 +51,6 @@ Git 工作区隔离技能：用 git worktree 为功能分支创建独立工作�
 
 Create, edit, and analyze PowerPoint presentations (.pptx): slide decks, templates, charts, speaker notes, and layout QA.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0006-p295)
+[Skill 仓库](https://github.com/chymbyted/skill-r0006-p313)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0006-p295/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0006-p313/releases/latest/download/skill.zip)
