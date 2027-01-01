@@ -61,3 +61,11 @@ pptx：PowerPoint 演示文稿制作与版式校验技能（上游 Anthropic ppt
 [Skill 仓库](https://github.com/chymbyted/skill-r0006-p332)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0006-p332/releases/latest/download/skill.zip)
+
+## train-sentence-transformers
+
+Hugging Face 的 Sentence Transformers 训练与微调技能（上游 train-sentence-transformers 技能包）：损失与评测器选择、LoRA/Matryoshka 变体、训练模板脚本与模型卡要点整理
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0006-p347)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0006-p347/releases/latest/download/skill.zip)
