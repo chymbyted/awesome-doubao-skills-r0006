@@ -49,12 +49,11 @@ Git 工作区隔离技能：用 git worktree 为功能分支创建独立工作�
 
 ## pptx
 
-Create, edit, and analyze PowerPoint presentations (.pptx): slide decks, templates, charts, speaker notes, and layout QA.
+pptx：PowerPoint 演示文稿制作与版式校验技能（上游 Anthropic pptx 技能包），支持按大纲生成 .pptx、讲稿备注、缩略图与文件结构校验。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0006-p313)
+[Skill 仓库](https://github.com/chymbyted/skill-r0006-p341)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0006-p313/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0006-p341/releases/latest/download/skill.zip)
 ## recruit-screen-kit
 
 候选人简历初筛与评分工作流：按用人单位的招聘评分办法核对硬性条件、计算综合得分，输出每位候选人的结果 JSON 与面试名单 CSV。
