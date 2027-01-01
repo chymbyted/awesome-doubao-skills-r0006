@@ -54,3 +54,11 @@ Create, edit, and analyze PowerPoint presentations (.pptx): slide decks, templat
 [Skill 仓库](https://github.com/chymbyted/skill-r0006-p313)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0006-p313/releases/latest/download/skill.zip)
+
+## recruit-screen-kit
+
+候选人简历初筛与评分工作流：按用人单位的招聘评分办法核对硬性条件、计算综合得分，输出每位候选人的结果 JSON 与面试名单 CSV。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0006-p332)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0006-p332/releases/latest/download/skill.zip)
